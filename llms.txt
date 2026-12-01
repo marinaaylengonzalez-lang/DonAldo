@@ -9,6 +9,6 @@
 
 ## Datos útiles
 - Chef: Aldo Benegas.
-- Reservas online desde la web: fecha, horario, cantidad de personas y salón o patio. La confirmación llega por WhatsApp.
+- Reservas online desde la web: fecha, horario, cantidad de personas y salón o exterior. La confirmación llega por WhatsApp.
 - Hay opciones vegetarianas y veganas. La cocina no es libre de contaminación cruzada con gluten (no se ofrecen platos sin TACC).
 - Instagram: https://www.instagram.com/donaldowinerestobar/
